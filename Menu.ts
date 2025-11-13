@@ -151,7 +151,6 @@ export function main() {
                 console.log("\nOpção Inválida!");
                 break;
         }
-        leia.keyInPause("\nPressione qualquer tecla para continuar...");
     }
     function sobre(): void {
         console.log("\n*****************************************************");
