@@ -11,11 +11,14 @@ export function main() {
         console.log("               LOJA VIRTUAL - GEEK");
         console.log("**************************************************");
         console.log("                                                  ");
-        console.log("            1 - Cadastrar novo produto            ");
-        console.log("            2 - Listar todos os produtos          ");
+        console.log("            1 - Listar todos os produtos          ");
+        console.log("            2 - Cadastrar novo produto            ");
         console.log("            3 - Consultar produto por ID          ");
         console.log("            4 - Aplicar desconto em produto       ");
-        console.log("            5 - Deletar produto                    ");
+        console.log("            5 - Adicionar Estoque                 ");
+        console.log("            6 - Registrar Venda (Remover Estoque) ");
+        console.log("            7 - Atualizar Preço                   ");
+        console.log("            8 - Deletar Produto                   "); 
         console.log("            9 - Sair                              ");
         console.log("                                                  ");
         console.log("**************************************************");
@@ -58,6 +61,24 @@ export function main() {
             break;
         
         case 5:
+            console.log(colors.fg.whitestrong, 
+                    "\n\nAdicionar Estoque: \n\n", colors.reset);
+            break;
+
+            
+        case 6:
+            console.log(colors.fg.whitestrong, 
+                    "\n\nResgistar Venda (Remover estoque): \n\n", colors.reset);
+            break;
+
+            
+        case 7:
+            console.log(colors.fg.whitestrong, 
+                    "\n\nAtualizar preco: \n\n", colors.reset);
+            break;
+
+            
+        case 8:
             console.log(colors.fg.whitestrong, 
                     "\n\nDeletar produto: \n\n", colors.reset);
             break;
